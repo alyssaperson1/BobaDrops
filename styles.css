@@ -12,6 +12,23 @@ h1{
     color: white;
 }
 
-p{
+p, figcaption{
     color: #F6D193;
+}
+
+a{
+    color: white;
+}
+
+a:active{
+    color: #F6D193;
+}
+
+a:hover{
+    color: orangered;
+}
+
+a:visited{
+    color:aliceblue;
+    
 }
