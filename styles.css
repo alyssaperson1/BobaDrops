@@ -1,10 +1,11 @@
 body{
     text-align: center;
     background-color: #C76B0F;
+    font-family: 'Arial';
 }
 
 img{
-    width: 400px;
+    width: 200px;
     height: auto;
 }
 
@@ -30,5 +31,5 @@ a:hover{
 
 a:visited{
     color:aliceblue;
-    
+
 }
